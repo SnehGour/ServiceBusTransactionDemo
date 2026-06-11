@@ -1,0 +1,77 @@
+# Build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio
+.vs/
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# NuGet
+*.nupkg
+packages/
+!**/packages/build/
+
+# Logs
+*.log
+
+# Azure Functions local settings
+local.settings.json
+
+# App settings (if they contain secrets)
+appsettings.Development.json
+
+# Publish output
+publish/
+
+# Test Results
+TestResults/
+
+# Coverage
+coverage/
+coverage-results/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Azure
+.azure/
+
+# Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# DotCover
+*.dotCover
+
+# NCrunch
+_NCrunch_*
+.*crunch*.local.xml
+
+# BenchmarkDotNet
+BenchmarkDotNet.Artifacts/
+
+# Secrets
+secrets.json
+
+# Environment variables
+.env
+.env.*
+
+# Generated files
+Generated/
+
+.config
+
+appsettings.json
